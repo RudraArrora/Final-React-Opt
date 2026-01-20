@@ -11,7 +11,7 @@ function RenderCount({ name }) {
 }
 
 const Child = React.memo(function Child({ label }) {
-    console.log("Now i am not re rendering ")
+
   const start = performance.now();
   while (performance.now() - start < 5) {}
   return (

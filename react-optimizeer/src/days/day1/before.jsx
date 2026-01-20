@@ -11,7 +11,7 @@ function RenderCount({name}){
 }
 
 function Child({ label }) {
-    console.log("You didnt touched but i am still rerendering");
+
 const start= performance.now();
 while(performance.now()-start<5){}
   return (

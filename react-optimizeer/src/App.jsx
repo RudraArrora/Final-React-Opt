@@ -7,6 +7,8 @@ import Day3Before from "./days/day3/before";
 import Day3After from "./days/day3/after";
 import Day4Before from "./days/day4/before";
 import Day4After from "./days/day4/after";
+import Day5Before from "./days/day5/before";
+import Day5After from "./days/day5/after";
 const pages = [
   ["Day1 Before", <Day1Before />],
   ["Day1 After", <Day1After />],
@@ -15,7 +17,9 @@ const pages = [
   ["Day3 Before", <Day3Before />],
   ["Day3 After", <Day3After />],
   ["Day4 Before", <Day4Before />],
-  ["Day4 After", <Day4After/>],
+  ["Day4 After", <Day4After />],
+  ["Day5 Before", <Day5Before />],
+  ["Day5 After", <Day5After/>],
 ];
 
 export default function App() {
